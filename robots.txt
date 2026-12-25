@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mechmind-dwv.github.io/market-robotic/sitemap.xml

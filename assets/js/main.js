@@ -1,0 +1,1 @@
+async function loadJSON(p){const r=await fetch(p);return r.json()} function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}

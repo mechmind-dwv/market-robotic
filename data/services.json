@@ -1,0 +1,45 @@
+[
+  {
+    "id": "web-local",
+    "categoria": "Desarrollo web",
+    "nombre": "Web profesional para negocio local",
+    "problema": "Negocio visible en Maps sin web propia ni reservas directas.",
+    "solucion": "Web rápida con horario en vivo, carta/servicios, WhatsApp y QR.",
+    "alcance": "Página principal, secciones, contacto y despliegue.",
+    "entregables": [
+      "Web publicada",
+      "QR imprimible",
+      "Guía de cambios"
+    ],
+    "plazo": "A estimar por alcance",
+    "contratacion": "Presupuesto cerrado tras llamada"
+  },
+  {
+    "id": "reservas-qr",
+    "categoria": "Sistemas de reservas",
+    "nombre": "Reservas y pedidos por WhatsApp + QR",
+    "problema": "Reservas dispersas y llamadas perdidas.",
+    "solucion": "Flujo QR → WhatsApp con mensaje estructurado y enlace de calendario.",
+    "alcance": "Diseño del flujo e integración en web.",
+    "entregables": [
+      "Flujo activo",
+      "Plantillas de mensaje"
+    ],
+    "plazo": "A estimar por alcance",
+    "contratacion": "Presupuesto cerrado"
+  },
+  {
+    "id": "automatizacion",
+    "categoria": "Automatización",
+    "nombre": "Automatización e IA para negocios",
+    "problema": "Tareas repetitivas de atención, catálogo y seguimiento.",
+    "solucion": "Panel simple, respuestas asistidas e integraciones.",
+    "alcance": "Diagnóstico y módulo piloto medible.",
+    "entregables": [
+      "Piloto funcional",
+      "Informe de resultados"
+    ],
+    "plazo": "A estimar por alcance",
+    "contratacion": "Piloto con criterios de éxito"
+  }
+]
