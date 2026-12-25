@@ -14,7 +14,7 @@ Negocios de Chipiona visibles en Maps sin web propia: el cliente no encuentra ca
 Web publicada, horario en vivo, carta/servicios, WhatsApp, QR imprimible, panel simple de cambios y guía breve.
 
 ## No incluido / no inventado
-Sin precio publicado hasta decisión humana. Sin clientes, testimonios, acuerdos ni disponibilidad inventados. Panel e integraciones solo se afirman cuando estén implementados y verificados.
+Precio piloto decidido por Benjamín 2026-12-25: 149 € + 19 €/mes. Contacto por su WhatsApp, número pendiente de publicar. Sin clientes, testimonios, acuerdos ni disponibilidad inventados. Panel e integraciones solo se afirman cuando estén implementados y verificados.
 
 ## Validación
 PASS enlaces/JSON/SEO/secretos con tests/validate.py incluyendo producto.html.
