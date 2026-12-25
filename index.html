@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Market Robótic — Robótica, software y web</title>
+<meta name="description" content="Market Robótic: primera tienda física de robótica, software y web. Chipiona demuestra, Málaga expone, España franquicia.">
+<link rel="icon" href="brand/logo.svg">
+<style>
+:root{--night:#07111f;--white:#f4f7fb;--turq:#00c2a8;--amber:#ffb000;--muted:#9fb0c3;--card:#0d1b2e;--line:#1d3552}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(900px 500px at 85% -10%,rgba(255,176,0,.22),transparent 60%),radial-gradient(800px 500px at 0% 10%,rgba(0,194,168,.18),transparent 55%),var(--night);color:var(--white)}
+a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:24px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.02em}.brand img{width:46px;height:46px}
+nav{display:flex;gap:10px;flex-wrap:wrap}nav a{text-decoration:none;border:1px solid var(--line);padding:9px 13px;border-radius:999px;color:var(--muted)}nav a:hover{color:var(--white);border-color:var(--turq)}
+.hero{padding:72px 0 44px}.kicker{color:var(--amber);font-weight:800;text-transform:uppercase;letter-spacing:.16em;font-size:.78rem}
+h1{font-size:clamp(2.6rem,7vw,5.6rem);line-height:.95;margin:14px 0}h1 span{color:var(--turq)}h1 em{color:var(--amber);font-style:normal}
+.lead{font-size:clamp(1.05rem,2.4vw,1.35rem);color:var(--muted);max-width:760px;line-height:1.6}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{text-decoration:none;font-weight:800;padding:14px 20px;border-radius:14px}.primary{background:var(--amber);color:#201500}.ghost{border:1px solid var(--line);color:var(--white)}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:34px 0}.card{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));border:1px solid var(--line);border-radius:24px;padding:26px}
+.card h2{margin:0 0 10px;font-size:1.7rem}.static{border-top:6px solid var(--turq)}.idea{border-top:6px solid var(--amber)}.card p,.card li{color:var(--muted);line-height:1.6}
+.map{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}.step b{font-size:1.15rem}.step p{color:var(--muted);line-height:1.6}.num{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--turq);color:#04231e;font-weight:900;margin-bottom:14px}.step:nth-child(2) .num{background:var(--amber);color:#201500}.step:nth-child(3) .num{background:var(--white);color:var(--night)}
+.quote{margin:44px 0;padding:30px;border-radius:24px;background:linear-gradient(90deg,rgba(0,194,168,.16),rgba(255,176,0,.16));border:1px solid var(--line);font-size:clamp(1.25rem,3vw,2rem);font-weight:800;line-height:1.35}
+footer{color:var(--muted);border-top:1px solid var(--line);padding:28px 0 40px;margin-top:20px}
+@media(max-width:760px){.tabs,.map{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}.hero{padding-top:44px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand"><img src="brand/logo.svg" alt="Market Robótic"> Market Robótic</div>
+  <nav><a href="#static">Static</a><a href="#idea">Idea</a><a href="#mapa">Mapa</a><a href="https://github.com/mechmind-dwv/market-robotic">GitHub</a></nav>
+</header>
+
+<section class="hero">
+  <div class="kicker">Robótica · Software · Web</div>
+  <h1>La tienda donde las <span>ideas</span> se vuelven <em>máquinas</em>.</h1>
+  <p class="lead">Market Robótic nace sin dinero inicial: el valor se paga con inteligencia e ideas. El dinero es un recurso y una forma de medir favores, no una religión.</p>
+  <div class="cta"><a class="btn primary" href="#idea">Entrar por Idea</a><a class="btn ghost" href="#static">Ver Static</a></div>
+</section>
+
+<section class="tabs">
+  <article class="card static" id="static">
+    <h2>Static</h2>
+    <p>La pata física: exposición permanente de robots, catálogos, muestrarios y demostraciones que se pueden tocar.</p>
+    <ul><li>Muestrarios de empresas de robótica</li><li>Demostraciones en tienda</li><li>Formación, mantenimiento e integración</li></ul>
+  </article>
+  <article class="card idea" id="idea">
+    <h2>Idea</h2>
+    <p>La pata digital: software, web y programación para negocios locales que quieren vender, reservar y crecer.</p>
+    <ul><li>Webs profesionales con WhatsApp y QR</li><li>Automatización y paneles simples</li><li>Catálogo digital conectado a la tienda</li></ul>
+  </article>
+</section>
+
+<section id="mapa">
+  <h2>El mapa</h2>
+  <div class="map">
+    <div class="step"><div class="num">1</div><b>Chipiona demuestra</b><p>Proyecto piloto: primeros clientes locales con el nodo Idea.</p></div>
+    <div class="step"><div class="num">2</div><b>Málaga expone</b><p>Recursos, catálogos y muestrarios para la tienda física Static.</p></div>
+    <div class="step"><div class="num">3</div><b>España franquicia</b><p>Cadena nacional cuando Chipiona y Málaga validen el modelo.</p></div>
+  </div>
+</section>
+
+<div class="quote">Un nombre. Dos pestañas. Un contenedor modular.<br>Market Robótic.</div>
+
+<footer>Market Robótic · Proyecto en validación · Chipiona → Málaga → España</footer>
+</div>
+</body>
+</html>
