@@ -6,7 +6,7 @@ products=json.load(open(os.path.join(root,"data/products.json")));services=json.
 check(isinstance(products,list),"products JSON lista")
 check(products==[],"catálogo Static vacío sin ficticios")
 check(all(set(["id","categoria","nombre","problema","solucion","alcance","entregables","plazo","contratacion"])<=set(s) for s in services),"estructura servicios")
-for f in ["index.html","static.html","idea.html"]:
+for f in ["index.html","static.html","idea.html","producto.html"]:
  html=open(os.path.join(root,f)).read()
  check("<title>" in html and 'name="description"' in html and 'rel="canonical"' in html,f"SEO básico {f}")
  for href in re.findall(r'(?:href|src)="([^"]+)"',html):
